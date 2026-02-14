@@ -1,0 +1,225 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial;
+}
+
+section{
+    padding:40px 20px;
+}
+
+h2{
+    margin-bottom:15px;
+}
+
+
+
+
+.header{
+    background:black;
+    color:white;
+    padding:15px;
+
+    display:flex;
+    justify-content:space-between;
+}
+
+.nav a{
+    color:white;
+    margin-left:10px;
+    text-decoration:none;
+}
+
+
+
+.hero{
+    height:60vh;
+    
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+}
+
+.btn{
+    padding:10px 20px;
+}
+
+
+
+
+.percent-box{
+    width:50%;
+    background:purple;
+    color:white;
+    padding:10px;
+}
+
+.vh-box{
+    height:40vh;
+    background:teal;
+}
+
+
+
+.box{
+    background:lightblue;
+    padding:20px;
+    margin:10px 0;
+    border:3px solid blue;
+}
+
+
+
+.inline{
+    background:yellow;
+}
+
+.block{
+    display:block;
+    background:orange;
+    margin-top:10px;
+}
+
+
+
+.parent{
+    position:relative;
+    height:120px;
+    background:lightgray;
+}
+
+.child{
+    position:absolute;
+    top:10px;
+    right:10px;
+    background:red;
+    color:white;
+}
+
+
+
+.flex{
+    display:flex;
+    gap:10px;
+}
+
+.item{
+    flex:1;
+    background:coral;
+    padding:20px;
+}
+
+
+
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+}
+
+.g{
+    background:lightgreen;
+    padding:30px;
+}
+
+
+
+.cards{
+    display:flex;
+    gap:10px;
+}
+
+.card{
+    flex:1;
+    background:blue;
+    padding:20px;
+}
+
+
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+}
+
+.gallery img{
+    width:100%;
+}
+
+
+
+table,th,td{
+    border:1px solid black;
+    border-collapse:collapse;
+    padding:8px;
+}
+
+
+
+form{
+    display:flex;
+    flex-direction:column;
+    width:250px;
+}
+
+input,textarea{
+    margin:6px 0;
+    padding:8px;
+}
+
+
+
+.mobile{
+    background-color: red;
+    
+}
+
+
+
+
+@media(max-width:900px){
+
+    .grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .gallery{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+
+@media(max-width:600px){
+
+    .header{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .flex{
+        flex-direction:column;
+    }
+
+    .cards{
+        flex-direction:column;
+    }
+
+    .desktop{
+        display:none;
+    }
+
+    .mobile{
+        display:block;
+        color:red;
+    }
+}

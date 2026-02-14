@@ -1,0 +1,108 @@
+.footer {
+  background: #0f4c45;
+  color: #dcdcdc;
+  padding: 50px 80px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 0.8fr 1.5fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.brand {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.logo {
+  width: 40px;
+}
+
+.brand h3 {
+  margin: 0;
+  color: azure;
+}
+
+.brand h3 span {
+  color: orangered;
+}
+
+.brand p {
+  font-size: 14px;
+  margin: 5px 0 0;
+}
+
+.contact p {
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.footer-links a {
+  display: block;
+  color: azure;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: orange;
+}
+
+
+
+.footer-newsletter h4 {
+  color: orange;
+  margin-bottom: 10px;
+}
+
+.footer-newsletter p {
+  font-size: 10px;
+  
+}
+
+.newsletter-box {
+  display: flex;
+  margin-top: 15px;
+  border-radius: 30px;
+ 
+  background-color: green;
+}
+
+.newsletter-box input {
+  border: none;
+  padding: 12px 15px;
+  flex: 1;
+  outline: none;
+}
+
+.newsletter-box button {
+  background-color: green;
+  color:azure;
+  border: none;
+  padding: 0 25px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 13px;
+  color: azure;
+}
+.logo{
+  height: 100px;
+  width: 100px
+}
+.contactus{
+  display flex;
+  flex-direction: row;
+}
+
+
+
+
+

@@ -1,0 +1,79 @@
+h1{
+background-color: aqua;
+
+}
+.box1{
+  height:600px ;
+  width:800px;
+  background-color: yellow;
+  margin-right:0%; 
+  padding: 100px 2px 3px 20px;
+ position:static;
+
+  
+  
+  
+  
+}
+#hellow{
+  background-color: green;
+padding-top: 300px;
+height:200px;
+width:600px;
+margin-bottom: 3px;
+padding-top: 30px;
+
+
+
+
+
+
+
+}
+*#hellow:hover{
+ 
+  border-radius: 100%;
+  border: 10px;
+  padding-right: 10px;
+  background-color: pink;
+  margin:top 200px;
+
+}
+
+html, body{
+  height: 10px;
+  background-color: blue;
+  
+
+
+}
+#btn{
+margin: 20px;
+background-color:blue;
+color:black;
+padding: 5px 10px;
+border: 2px solid beige;
+box-shadow: 10px 12px 23px;
+display: flex;
+justify-content: center;
+
+
+
+
+}
+
+.button{
+  background-color: yellow;
+  padding: 5px 10px;
+  color:black;
+  display: flex;
+  
+  
+}
+.image{
+  display: flex;
+  justify-content: center;
+}
+button:hover{
+  background-color: aquamarine;
+}
